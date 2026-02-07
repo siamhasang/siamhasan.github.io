@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siam Hasan | Student Editor & Entrepreneur</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0b0f1a;
+      --card: rgba(255, 255, 255, 0.05);
+      --accent: #00f7ff;
+      --accent2: #7f5af0;
+      --text: #eaeaea;
+      --muted: #9aa4b2;
+      --glow: 0 0 20px rgba(0, 247, 255, 0.4);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #11162a, var(--bg));
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      z-index: -1;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .hero {
+      max-width: 900px;
+      backdrop-filter: blur(14px);
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 4rem 2rem;
+      box-shadow: var(--glow);
+    }
+
+    .hero h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+      color: var(--accent);
+      text-shadow: var(--glow);
+    }
+
+    .hero h2 {
+      font-weight: 300;
+      font-size: 1.2rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      max-width: 650px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 1.2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 0.9rem 2rem;
+      border-radius: 30px;
+      border: 1px solid var(--accent);
+      background: transparent;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      letter-spacing: 1px;
+      transition: 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent, rgba(0,247,255,0.2), transparent);
+      transform: translateX(-100%);
+      transition: 0.4s ease;
+    }
+
+    .btn:hover::after {
+      transform: translateX(100%);
+    }
+
+    .btn:hover {
+      box-shadow: var(--glow);
+    }
+
+    section {
+      padding: 6rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h3 {
+      font-family: 'Orbitron', sans-serif;
+      color: var(--accent2);
+      letter-spacing: 2px;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 2rem;
+      backdrop-filter: blur(10px);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--glow);
+    }
+
+    .card h4 {
+      margin-bottom: 0.8rem;
+      color: var(--accent);
+    }
+
+    footer {
+      padding: 3rem 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer span {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>Siam Hasan</h1>
+      <h2>Student • Editor • Entrepreneur</h2>
+      <p id="typing"></p>
+      <div class="buttons">
+        <a href="#about" class="btn">About Me</a>
+        <a href="#skills" class="btn">Skills</a>
+        <a href="#contact" class="btn">Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h3>ABOUT</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Who I Am</h4>
+        <p>
+          I’m Siam Hasan, a student editor with an entrepreneurial vision.
+          I focus on creating sharp, impactful visuals while building
+          long-term digital ideas.
+        </p>
+      </div>
+      <div class="card">
+        <h4>My Mindset</h4>
+        <p>
+          Dark, focused, and futuristic. I believe consistency, skill, and
+          strategy turn creativity into power.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h3>SKILLS</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Video Editing</h4>
+        <p>Clean cuts, cinematic pacing, cyber-style visuals.</p>
+      </div>
+      <div class="card">
+        <h4>Creative Strategy</h4>
+        <p>Turning ideas into content that actually performs.</p>
+      </div>
+      <div class="card">
+        <h4>Entrepreneurship</h4>
+        <p>Brand mindset, growth thinking, digital-first execution.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>CONNECT</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Let’s Build</h4>
+        <p>
+          Open to collaborations, editing projects, and digital ideas.
+          Reach out at: <a href="mailto:siamhasanofficial1@hotmail.com" style="color: var(--accent);">siamhasanofficial1@hotmail.com</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 <span>Siam Hasan</span> • Built with a cyber aesthetic
+  </footer>
+
+  <script>
+    const text = "Editing visuals, engineering ambition — a student editor building ideas in the digital dark with a cyber-driven mindset.";
+    let i = 0;
+    const speed = 45;
+    const target = document.getElementById("typing");
+
+    function typeEffect() {
+      if (i < text.length) {
+        target.innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeEffect, speed);
+      }
+    }
+
+    window.addEventListener("load", typeEffect);
+  </script>
+</body>
+</html>
+
